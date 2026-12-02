@@ -1,6 +1,6 @@
 # 👨🏾‍💻 Rafael Gomes 
 
-**`Jovem Aprendiz`**
+**`Estágiario SOMPO**
 
 Me chamo Rafael Gomes do Nascimento, tenho 19 anos, e sou de São Paulo. Cursei ensino medio técnico em 
 T.I no campus UNASP São Paulo, e atualmente curso Ciencia da Computação no mesmo campus. No momento exerço a função de jovem aprendiz. Neste perfil compartilharei todos os meus conhecimentos e avanços em tecnlogia.
